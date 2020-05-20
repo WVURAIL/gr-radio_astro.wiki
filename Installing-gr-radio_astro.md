@@ -29,10 +29,9 @@ _Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
 
 ## Installing the latest tested build
 * Unzip the build release [v2020.05-gr38](https://github.com/WVURAIL/gr-radio_astro/releases/tag/v2020.05-gr38) and move to the unzipped  `gr-radio_astro` folder
-* make a build directory `mkdir build`
+* make a build directory `mkdir build` and go inside it `cd build`
 * run the following in the `build` directory
 ```
-cd mkdir
 cmake ..
 sudo make
 sudo make install
@@ -50,10 +49,9 @@ sudo ldconfig
 
 `git checkout gr38`
 
-* make a build directory `mkdir build`
+* make a build directory `mkdir build` and go inside it `cd mkdir`
 * run the following in the `build` directory
 ```
-cd mkdir
 cmake ..
 sudo make
 sudo make install
