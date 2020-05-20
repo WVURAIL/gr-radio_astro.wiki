@@ -17,7 +17,10 @@ _Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
 
 ### Aside: Installing GNURadio in Ubuntu 20.04
 * Open **Terminal**
-* run `sudo apt install gnuradio gr-osmosdr airspy python3-h5py python3-ephem`
+* Install gnuradio, external python dependencies and SDR drivers
+`sudo apt install gnuradio gr-osmosdr airspy python3-h5py python3-ephem`
+* In at least one test case `liborc-0.4-dev` was need to be installed by running 
+`sudo apt install liborc-0.4-dev`
 
 ***
 
