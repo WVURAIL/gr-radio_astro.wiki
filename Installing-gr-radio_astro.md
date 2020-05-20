@@ -22,30 +22,42 @@ _Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
 ***
 
 ## Installing the latest tested build
-* Unzip the build release and move to the unzipped  `gr-radio_astro` folder
+* Unzip the build release [v2020.05-gr38](https://github.com/WVURAIL/gr-radio_astro/releases/tag/v2020.05-gr38) and move to the unzipped  `gr-radio_astro` folder
 * make a build directory `mkdir build`
 * run the following in the `build` directory
-`cd mkdir`
-`cmake ..`
-`sudo make`
-`sudo make install`
-`sudo ldconfig`
+```
+cd mkdir
+cmake ..
+sudo make
+sudo make install
+sudo ldconfig
+```
 
 ## Installing from github
 
 * Open **Terminal**
 * Clone the repository 
 `git clone https://github.com/WVURAIL/gr-radio_astro.git` 
-* switch to the GNURadio 3.8 development branch
+* switch to the GNURadio 3.8
 `git checkout gr38`
 * make a build directory `mkdir build`
 * run the following in the `build` directory
-`cd mkdir`
-`cmake ..`
-`sudo make`
-`sudo make install`
-`sudo ldconfig`
+```
+cd mkdir
+cmake ..
+sudo make
+sudo make install
+sudo ldconfig
+```
 
+### developing for GNURadio 3.8
+
+Restrict all development and testing to the `gr38-dev` branch
+* switch to the `gr38-dev` branch
+```
+git checkout gr38-dev
+```
+* Submit pull request to merge into the `gr38` release branch 
 
 
 
