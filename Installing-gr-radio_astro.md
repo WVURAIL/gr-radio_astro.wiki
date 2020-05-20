@@ -67,7 +67,7 @@ git checkout gr38-dev
 ```
 * Submit pull request to merge into the `gr38` release branch 
 
-* for example compare the two branches over [here](https://github.com/WVURAIL/gr-radio_astro/compare/gr38...gr38_dev) 
+* A simple way to do this on github.com is by going to [this Link](https://github.com/WVURAIL/gr-radio_astro/compare/gr38...gr38_dev). Compare the changes, of satisfied click the create pull request button.
 
 
 
