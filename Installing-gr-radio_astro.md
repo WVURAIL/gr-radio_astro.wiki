@@ -7,9 +7,9 @@ Welcome to the gr-radio_astro wiki!
 
 ***
 
-# installing gr-radio astro for GNUradio 3.8
+# Installing gr-radio_astro for GNUradio 3.8
 
-GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3. Currently only spectrometer_w_cal.grc is the only application tested 
+GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3. Currently only spectrometer_w_cal.grc is the only application ported
 
 _Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
 
