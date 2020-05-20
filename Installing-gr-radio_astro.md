@@ -43,9 +43,13 @@ sudo ldconfig
 
 * Open **Terminal**
 * Clone the repository 
+
 `git clone https://github.com/WVURAIL/gr-radio_astro.git` 
+
 * switch to the GNURadio 3.8
+
 `git checkout gr38`
+
 * make a build directory `mkdir build`
 * run the following in the `build` directory
 ```
