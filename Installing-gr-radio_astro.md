@@ -3,7 +3,7 @@ Welcome to the gr-radio_astro wiki!
 
 # Installing gr-radio_astro for GNURadio 3.7
 
-[Details]https://github.com/WVURAIL/gr-radio_astro/wiki/gr-radio_astro-for-GNUrdio-3.7)
+[Details](https://github.com/WVURAIL/gr-radio_astro/wiki/gr-radio_astro-for-GNUrdio-3.7)
 
 ***
 
