@@ -39,7 +39,7 @@ sudo ldconfig
 ```
 and then run the following command to make sure it is installed in the python environment the same as GNURadio
 
-`cp -r /usr/lib/python3/distpackages/radio_astro /usr/lib/python3.8/distpackages/`
+`cp -r /usr/lib/python3/dist-packages/radio_astro /usr/lib/python3.8/distpackages/`
 
 ## Installing from github
 
