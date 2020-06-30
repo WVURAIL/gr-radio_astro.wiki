@@ -21,6 +21,10 @@ _Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
 
 `sudo apt install gnuradio gr-osmosdr airspy python3-h5py python3-ephem`
 
+and 
+
+`cp -r /usr/lib/python3/distpackages/radio_astro /usr/lib/python3.8/distpackages/`
+
 * In at least one test case `liborc-0.4-dev` was need to be installed by running 
 
 `sudo apt install liborc-0.4-dev`
