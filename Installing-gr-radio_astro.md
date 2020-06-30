@@ -60,6 +60,9 @@ sudo make
 sudo make install
 sudo ldconfig
 ```
+and then run the following command to make sure it is installed in the python environment the same as GNURadio
+
+`cp -r /usr/lib/python3/distpackages/radio_astro /usr/lib/python3.8/distpackages/`
 
 ### developing for GNURadio 3.8
 
