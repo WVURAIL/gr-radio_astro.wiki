@@ -39,7 +39,7 @@ sudo ldconfig
 ```
 and then run the following command to make sure it is installed in the python environment the same as GNURadio
 
-`cp -r /usr/local/lib/python3/dist-packages/radio_astro /usr/local/lib/python3.8/dist-packages/`
+`sudo cp -r /usr/local/lib/python3/dist-packages/radio_astro /usr/local/lib/python3.8/dist-packages/`
 
 ## Installing from github
 
@@ -52,7 +52,7 @@ and then run the following command to make sure it is installed in the python en
 
 `git checkout gr38`
 
-* make a build directory `mkdir build` and go inside it `cd mkdir`
+* make a build directory `mkdir build` and go inside it `cd build`
 * run the following in the `build` directory
 ```
 cmake ..
@@ -62,7 +62,7 @@ sudo ldconfig
 ```
 and then run the following command to make sure it is installed in the python environment the same as GNURadio
 
-`cp -r /usr/local/lib/python3/dist-packages/radio_astro /usr/local/lib/python3.8/dist-packages/`
+`sudo cp -r /usr/local/lib/python3/dist-packages/radio_astro /usr/local/lib/python3.8/dist-packages/`
 
 ### developing for GNURadio 3.8
 
