@@ -28,8 +28,10 @@ sudo make install
        c. Right click on the folder.
        d. Select Properties. 
        e. Double click the "Parent folder:" path and copy it to the clipboard.
-       d. In the prefix variable box in the `spectrometer_w_cal.grc` program, paste the path name inside the quotes in the **Value** box. (Delete any existing path name.)
-       e. Then append the actual folder name to the end of the parent path. Be sure to separate folder names with a / and end with a /.
+       d. In the prefix variable box in the `spectrometer_w_cal.grc` program, paste the path name inside the 
+          quotes in the **Value** box. (Delete any existing path name.)
+       e. Then append the actual folder name to the end of the parent path. Be sure to separate folder
+          names with a / and end with a /.
        d. Example: 
               Parent folder: home/Jansky/radio_astronomy
               data folder name: horn_data_2020
