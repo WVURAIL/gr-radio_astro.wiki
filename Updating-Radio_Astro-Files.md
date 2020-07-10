@@ -9,7 +9,9 @@
 8. Then type 
 
 `cmake ..
+
 sudo make
+
 sudo make install`
 
 9. The update is complete.
