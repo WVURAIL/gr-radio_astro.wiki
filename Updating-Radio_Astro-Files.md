@@ -14,8 +14,29 @@ sudo make install
 ```
 9. The update is complete.
 
-# **TO Run the updated `spectrometer_w_cal.grc` file:**
-1. Open Gnuradio from the terminal window: `gnuradio-companion`
-2. Close any previous version of `spectrometer_w_cal.grc` that might be open.
+# To Run the updated `spectrometer_w_cal.grc` file:
+1. Open Gnuradio from the terminal window by typing `gnuradio-companion`
+2. Close any previous version of `spectrometer_w_cal.grc` that might be open in Gnuradio.
 3. Open the new version of `spectrometer_w_cal.grc` from the folder `/gr-radio_astro/examples/`
-4. Run the program
+4. Run the program.
+5. Before running, change the folder path name in the **prefix** variable box in the upper right corner of the Gnuradio palette.
+   HINT: A method for reducing path name errors is described as follows:
+       a. Open the File Navigation window (folder icon).
+       b. Navigate to the folder to which you want to save the spectrum files.
+       c. Right click on the folder.
+       d. Select Properties. 
+       e. Double click the _Parent folder:_ path, and copy it to the .
+       d. In the **prefix** variable box in the `spectrometer_w_cal.grc` program, paste the path name inside the quotes in the **Value** box. (Delete any existing path name.)
+       e. Then append the actual folder name to the end of the parent path. Be sure to separate folder names with a / and end with a /.
+       d. Example: Parent folder: home/Jansky/radio_astronomy
+                   data folder name: horn_data_2020
+                   Value to type into the **_prefix_** variable box: "home/Jansky/radio_astronomy/horn_data_2020/"
+ 
+
+ 
+
+
+
+
+   
+6. The program should be ready to run on your computer!
