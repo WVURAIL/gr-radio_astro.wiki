@@ -36,11 +36,14 @@ sudo make install
        d. In the **prefix** variable box in the `spectrometer_w_cal.grc` program, paste the path name inside the quotes in the **Value** box. (Delete any existing path name.)
 
        e. Then append the actual folder name to the end of the parent path. Be sure to separate folder names with a / and end with a /.
-       d. Example: Parent folder: home/Jansky/radio_astronomy
 
-                   data folder name: horn_data_2020
+       d. Example: 
 
-                   Value to type into the **_prefix_** variable box: "home/Jansky/radio_astronomy/horn_data_2020/"
+              Parent folder: home/Jansky/radio_astronomy
+
+              data folder name: horn_data_2020
+
+              Value to type into the **_prefix_** variable box: "home/Jansky/radio_astronomy/horn_data_2020/"
  
 
  
