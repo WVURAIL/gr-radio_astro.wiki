@@ -4,4 +4,12 @@
 3. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
 4. Type `git status` to check that you are "On branch gr38".
 5. Type `git pull`.
-6. 
+6. Change to the `build` directory.
+7. Type `rm -rf *`.
+8. Then type 
+
+`cmake ..
+sudo make
+sudo make install`
+
+9. The update is complete.
