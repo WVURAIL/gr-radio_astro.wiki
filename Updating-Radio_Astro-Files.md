@@ -22,6 +22,7 @@ sudo make install
 4. Run the program.
 5. Before running, change the folder path name in the **prefix** variable box in the upper right corner of the Gnuradio palette.
    HINT: A method for reducing path name errors is described as follows:
+
        a. Open the File Navigation window (folder icon).
 
        b. Navigate to the folder to which you want to save the spectrum files.
