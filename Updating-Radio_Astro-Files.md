@@ -1,4 +1,5 @@
 # Updating DSPIRA Files for Gnuradio 3.8
+
 1. From your home directory (`cd `), go to the gr-radio_astro folder: `cd gr-radio_astro`
 2. Type `git status`. Check the "On branch ..." statement at the top. You want to be in the gr38 branch. To get there, type `git checkout gr38`.
 3. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
@@ -22,14 +23,22 @@ sudo make install
 5. Before running, change the folder path name in the **prefix** variable box in the upper right corner of the Gnuradio palette.
    HINT: A method for reducing path name errors is described as follows:
        a. Open the File Navigation window (folder icon).
+
        b. Navigate to the folder to which you want to save the spectrum files.
+
        c. Right click on the folder.
+
        d. Select Properties. 
+
        e. Double click the _Parent folder:_ path, and copy it to the .
+
        d. In the **prefix** variable box in the `spectrometer_w_cal.grc` program, paste the path name inside the quotes in the **Value** box. (Delete any existing path name.)
+
        e. Then append the actual folder name to the end of the parent path. Be sure to separate folder names with a / and end with a /.
        d. Example: Parent folder: home/Jansky/radio_astronomy
+
                    data folder name: horn_data_2020
+
                    Value to type into the **_prefix_** variable box: "home/Jansky/radio_astronomy/horn_data_2020/"
  
 
