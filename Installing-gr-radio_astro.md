@@ -58,11 +58,21 @@ and then run the following command to make sure it is installed in the python en
 cmake ..
 sudo make
 sudo make install
-sudo ldconfig
 ```
-and then run the following command to make sure it is installed in the python environment the same as GNURadio
+Additional Steps for setting the proper Python environment:
 
-`sudo cp -r /usr/local/lib/python3/dist-packages/radio_astro /usr/local/lib/python3.8/dist-packages/`
+1. Open a terminal window.
+2. From the home directory (type `cd` ), and type `gedit .bashrc`.
+3. Scroll to the very bottom of this file, add a few spaces, and then copy and paste the following code: 
+   `export PYTHONPATH=/usr/local/lib/python3/dist-packages:/usr/local/lib/python3.8/dist-packages:$PYTHONPATH`
+4. Save and close (x in upper right corner).
+5. Go to the folder by typing: `cd /usr/local/lib/python3.8/dist-packages`
+6. Type `ls`
+7. If the folder `radio_astro` exists, delete it by typing `rm rf radio_astro`.
+
+
+
+``
 
 ### developing for GNURadio 3.8
 
