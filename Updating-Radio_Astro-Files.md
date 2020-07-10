@@ -35,7 +35,7 @@ sudo make install
        d. Example: 
               Parent folder: home/Jansky/radio_astronomy
               data folder name: horn_data_2020
-              Value to type into the **_prefix_** variable box: "home/Jansky/radio_astronomy/horn_data_2020/"
+              Value to type into the "prefix" variable box: "home/Jansky/radio_astronomy/horn_data_2020/"
  
 
  
