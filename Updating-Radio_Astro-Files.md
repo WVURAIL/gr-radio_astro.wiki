@@ -6,7 +6,7 @@
 5. Type `git pull`.
 6. Change to the `build` directory.
 7. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
-8. Then type 
+8. Then run the following: 
 ```
 cmake ..
 sudo make
