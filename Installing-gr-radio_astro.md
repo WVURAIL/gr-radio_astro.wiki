@@ -63,7 +63,8 @@ Additional Steps for setting the proper Python environment:
 
 1. Open a terminal window.
 2. Make sure you are at the home directory (type `cd` ); type `gedit .bashrc`. This opens the bashrc file in an editor.
-3. Scroll to the very bottom of this file, add a few spaces, and then copy and paste the following code: 
+3. Scroll to the very bottom of this file, add a few spaces, and then copy and paste the following code:
+ 
    `export PYTHONPATH=/usr/local/lib/python3/dist-packages:/usr/local/lib/python3.8/dist-packages:$PYTHONPATH`
 4. Save and close (x in upper right corner).
 5. Go to the folder by typing: `cd /usr/local/lib/python3.8/dist-packages`
