@@ -13,3 +13,9 @@ sudo make
 sudo make install
 ```
 9. The update is complete.
+
+# **TO Run the updated `spectrometer_w_cal.grc` file:**
+1. Open Gnuradio from the terminal window: `gnuradio-companion`
+2. Close any previous version of `spectrometer_w_cal.grc` that might be open.
+3. Open the new version of `spectrometer_w_cal.grc` from the folder `/gr-radio_astro/examples/`
+4. Run the program
