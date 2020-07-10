@@ -69,10 +69,9 @@ Additional Steps for setting the proper Python environment:
 5. Go to the folder by typing: `cd /usr/local/lib/python3.8/dist-packages`
 6. Type `ls`
 7. If the folder `radio_astro` exists, delete it by typing `rm rf radio_astro`.
+8. Check for proper installment by opening a new terminal window and starting Gnuradio (`gnuradio-companion`)
+9. Run spectrometer_w_cal.grc. If no error occurs, installation was a success!
 
-
-
-``
 
 ### developing for GNURadio 3.8
 
