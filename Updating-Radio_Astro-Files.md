@@ -5,13 +5,11 @@
 4. Type `git status` to check that you are "On branch gr38".
 5. Type `git pull`.
 6. Change to the `build` directory.
-7. Type `rm -rf *`.
+7. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
 8. Then type 
-
 ```
 cmake ..
 sudo make
 sudo make install
 ```
-
 9. The update is complete.
