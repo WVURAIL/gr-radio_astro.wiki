@@ -59,7 +59,7 @@ cmake ..
 sudo make
 sudo make install
 ```
-Additional Steps for setting the proper Python environment:
+**Additional Steps for setting the proper Python environment:**
 
 1. Open a terminal window.
 2. Make sure you are at the home directory (type `cd` ); type `gedit .bashrc`. This opens the bashrc file in an editor.
