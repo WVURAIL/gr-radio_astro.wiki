@@ -5,7 +5,7 @@
 3. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
 4. Type `git status` to check that you are "On branch gr38".
 5. Type `git pull`.
-6. Change to the `build` directory.
+6. Change to the `build` directory: `cd build`
 7. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
 8. Then run the following: 
 ```
