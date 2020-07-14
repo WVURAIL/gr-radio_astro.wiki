@@ -1,19 +1,20 @@
 # Updating DSPIRA Files for Gnuradio 3.8
 
-1. From your home directory (`cd `), go to the gr-radio_astro folder: `cd gr-radio_astro`
-2. Type `git status`. Check the "On branch ..." statement at the top. You want to be in the gr38 branch. To get there, type `git checkout gr38`.
+1. Open the terminal window.
+2. From your home directory (`cd `), go to the gr-radio_astro folder: `cd gr-radio_astro`
+3. Type `git status`. Check the "On branch ..." statement at the top. You want to be in the gr38 branch. To get there, type `git checkout gr38`.
 3. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
-4. Type `git status` to check that you are "On branch gr38".
-5. Type `git pull`.
-6. Change to the `build` directory: `cd build`
-7. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
-8. Then run the following: 
+5. Type `git status` to check that you are "On branch gr38".
+6. Type `git pull`.
+7. Change to the `build` directory: `cd build`
+8. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
+9. Then run the following: 
 ```
 cmake ..
 sudo make
 sudo make install
 ```
-9. The update is complete.
+10. The update is complete.
 
 # To Run the updated `spectrometer_w_cal.grc` file:
 1. Open Gnuradio from the terminal window by typing `gnuradio-companion`
