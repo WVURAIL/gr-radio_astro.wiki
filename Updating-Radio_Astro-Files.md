@@ -21,7 +21,7 @@ sudo make install
 2. Close any previous version of `spectrometer_w_cal.grc` that might be open in Gnuradio.
 3. Open the new version of `spectrometer_w_cal.grc` from the folder `/gr-radio_astro/examples/`
 4. Open the program.
-5. Before running, open the **prefix** variable box in the upper right corner of the Gnuradio palette,
+5. Before running, open the **prefix** variable box in the upper right corner of the Gnuradio canvas,
    and change the folder path name in the **Value** box.
    HINT: A method for reducing path name errors is described as follows:
 
