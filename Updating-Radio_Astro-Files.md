@@ -6,9 +6,11 @@
 3. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
 5. Type `git status` to check that you are "On branch gr38".
 6. Type `git pull`.
-7. Change to the `build` directory: `cd build`
-8. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
-9. Then run the following: 
+* If a warning message shows up about local changes made that could overwrite files, type `git stash`.
+* Then type 'git pull' again.
+8. Change to the `build` directory: `cd build`
+9. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
+10. Then run the following: 
 ```
 cmake ..
 sudo make
