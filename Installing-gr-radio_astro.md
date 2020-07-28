@@ -1,5 +1,11 @@
-Welcome to the gr-radio_astro wiki!
+- [Installing gr-radio_astro for GNURadio 3.7](#installing-gr-radio-astro-for-gnuradio-37)
+- [Installing gr-radio_astro for GNUradio 3.8](#installing-gr-radio-astro-for-gnuradio-38)
+    + [Aside: Installing GNURadio in Ubuntu 20.04](#aside--installing-gnuradio-in-ubuntu-2004)
+  * [Installing the latest tested build](#installing-the-latest-tested-build)
+  * [Installing from github](#installing-from-github)
+    + [developing for GNURadio 3.8](#developing-for-gnuradio-38)
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Installing gr-radio_astro for GNURadio 3.7
 
