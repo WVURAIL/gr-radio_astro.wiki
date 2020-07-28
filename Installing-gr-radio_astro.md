@@ -23,7 +23,7 @@ _Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
 
 * Also install the following packages
 
-`sudo apt install git liborc-0.4-dev`
+`sudo apt install git cmake liborc-0.4-dev`
 
 ***
 
