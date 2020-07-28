@@ -16,7 +16,7 @@
 
 GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3. Currently only spectrometer_w_cal.grc is the only application ported
 
-_Note: on Ubuntu 20.04 GNUradio 3.8 is installed by default_
+_Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default_
 
 ***
 
