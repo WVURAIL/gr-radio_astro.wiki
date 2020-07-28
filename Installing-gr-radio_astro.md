@@ -48,6 +48,10 @@ and then run the following command to make sure it is installed in the python en
 
 `git clone https://github.com/WVURAIL/gr-radio_astro.git` 
 
+* Switch to the `gr-radio_astro` directory
+
+`cd gr-radio_astro`
+
 * switch to the GNURadio 3.8
 
 `git checkout gr38`
