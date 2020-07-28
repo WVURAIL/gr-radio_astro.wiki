@@ -5,7 +5,6 @@
   * [Installing from github](#installing-from-github)
     + [developing for GNURadio 3.8](#developing-for-gnuradio-38)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Installing gr-radio_astro for GNURadio 3.7
 
