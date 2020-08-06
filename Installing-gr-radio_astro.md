@@ -64,7 +64,7 @@ and then run the following command to make sure it is installed in the python en
 * Open **Terminal**
 * Clone the repository 
 
-`git clone -b v2020.08-gr38 git@github.com:WVURAIL/gr-radio_astro.git`
+`git clone -b v2020.08-gr38 https://github.com/WVURAIL/gr-radio_astro.git`
 
 * Move into the cloned repository `cd gr-radio_astro`
 * make a build directory `mkdir build` and go inside it `cd build`
