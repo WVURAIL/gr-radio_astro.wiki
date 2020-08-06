@@ -33,7 +33,7 @@ _Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default_
 ***
 
 ## Installing the latest tested build
-* Unzip the build release [v2020.05-gr38](https://github.com/WVURAIL/gr-radio_astro/releases/tag/v2020.05-gr38) and move to the unzipped  `gr-radio_astro` folder
+* Unzip the build release [v2020.08-gr38](https://github.com/WVURAIL/gr-radio_astro/releases/tag/v2020.08-gr38) and move to the unzipped  `gr-radio_astro` folder
 * make a build directory `mkdir build` and go inside it `cd build`
 * run the following in the `build` directory
 ```
@@ -64,16 +64,9 @@ and then run the following command to make sure it is installed in the python en
 * Open **Terminal**
 * Clone the repository 
 
-`git clone https://github.com/WVURAIL/gr-radio_astro.git` 
+`git clone -b v2020.08-gr38 git@github.com:WVURAIL/gr-radio_astro.git`
 
-* Switch to the `gr-radio_astro` directory
-
-`cd gr-radio_astro`
-
-* switch to the GNURadio 3.8
-
-`git checkout gr38`
-
+* Move into the cloned repository `cd gr-radio_astro`
 * make a build directory `mkdir build` and go inside it `cd build`
 * run the following in the `build` directory
 ```
