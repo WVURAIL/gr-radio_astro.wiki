@@ -8,7 +8,7 @@
 
 # Installing gr-radio_astro for GNURadio 3.7
 
-[Details](https://github.com/WVURAIL/gr-radio_astro/wiki/gr-radio_astro-for-GNUrdio-3.7)
+GNURadio 3.7 is not longer support. 
 
 ***
 
