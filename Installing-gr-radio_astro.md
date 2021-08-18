@@ -8,19 +8,19 @@
 
 # Installing gr-radio_astro for GNURadio 3.7
 
-GNURadio 3.7 is not longer support. 
+GNURadio 3.7 is not longer support. `gr37_maint` branch is the last 3.7 codebase. 
 
 ***
 
 # Installing gr-radio_astro for GNUradio 3.8
 
-GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3. Currently only spectrometer_w_cal.grc is the only application ported
+GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3.
 
-_Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default_
+_Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default. Ubuntu 20.04 and up work with this software out of the box_
 
 ***
 
-### Aside: Installing GNURadio in Ubuntu 20.04
+### Aside: Installing GNURadio 
 * Open **Terminal**
 * Install gnuradio, external python dependencies and SDR drivers
 
