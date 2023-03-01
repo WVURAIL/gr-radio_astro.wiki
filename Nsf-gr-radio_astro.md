@@ -12,7 +12,8 @@ Because the computer load for transients and spectra the some of the plotting fu
 
 A summary of different Designs and devices is listed below:
 
-1. NsfIntegrate30 - RTL-SDR compatible devices operating with 3.0 MHz bandwidth
+1. NsfIntegrate24 - RTL-SDR compatible devices operating with 2.4 MHz bandwidth (recommended)
+   NsfIntegrate30 - RTL-SDR compatible devices operating with 3.0 MHz bandwidth
 2. NsfIntegrate45 - PlutoSdr devices operating at 4.5 MHz and not dropping any samples
 3. NsfIntegrate60 - AIRSPY Mini devices at 6.0 MHz
 5. NsfIntegrate70 - PlutoSdr devices operating at 7.0 MHz but dropping samples (as high as 12 MHz works, but more samples are dropped).
