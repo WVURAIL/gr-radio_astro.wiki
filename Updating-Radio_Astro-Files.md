@@ -2,9 +2,9 @@
 
 1. Open the terminal window.
 2. From your home directory (`cd `), go to the gr-radio_astro folder: `cd gr-radio_astro`
-3. Type `git status`. Check the "On branch ..." statement at the top. You want to be in the gr38 branch. To get there, type `git checkout gr38`.
+3. Type `git status`. Check the "On branch ..." statement at the top. You want to be in the gr38 branch. To get there, type `git checkout main`.
 3. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
-5. Type `git status` to check that you are "On branch gr38".
+5. Type `git status` to check that you are "On branch main".
 6. Type `git pull`.
    * If a warning message shows up about local changes made that could overwrite files, type `git stash`.
    * Then type `git pull` again.
