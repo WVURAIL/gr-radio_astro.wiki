@@ -1,4 +1,4 @@
-# Updating DSPIRA Files for Gnuradio 3.8
+# Updating DSPIRA Files
 
 1. Open the terminal window.
 2. From your home directory (`cd `), go to the gr-radio_astro folder: `cd gr-radio_astro`
