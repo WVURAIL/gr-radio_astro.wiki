@@ -1,11 +1,11 @@
-# Radio research software
+Welcome to the gr-radio_astro wiki!
 
-GNU Radio research applications for spectral acquisition, event detection, and transient experiments.
-This wiki preserves observing and installation notes for `gr-radio_astro`.
+# This repository provides a set of GNURadio OOT modules to conduct Radio Astronomy experiments
 
-- [Current research installation and examples](https://github.com/WVURAIL/radio-research-software)
-- [NSF observing notes](https://github.com/WVURAIL/gr-radio_astro/wiki/Nsf-gr-radio_astro)
-- [Historical installation notes](https://github.com/WVURAIL/gr-radio_astro/wiki/Installing-gr-radio_astro)
+## [NSF software for Radio Astronomy with GNURadio](https://github.com/WVURAIL/gr-radio_astro/wiki/Nsf-gr-radio_astro)
 
-Classroom applications and their processing blocks now belong to [DSPIRA software](https://github.com/WVURAIL/dspira-software).
-Use the [DSPIRA installation guide](https://rail.wvu.edu/dspira/install-software/) for a classroom telescope.
+## [Installing gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/wiki/Installing-gr-radio_astro)
+
+## [Updating gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/wiki/Updating-Radio_Astro-Files)
+
+Starting a new classroom telescope? Use the [current installation guide](https://rail.wvu.edu/dspira/install-software/).
