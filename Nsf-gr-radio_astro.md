@@ -1,7 +1,5 @@
 # gr-radio_astro
 
-The programs are in the `examples/nsf` folder. Start them from that folder, so they find their settings.
-
 ##  This repository contains Radio Astronomy designs for observations of Neutral Hydrogen.   
 
 These designs, in the examples directory, build on Gnuradio capabilities.  
@@ -85,3 +83,4 @@ The calibrated in Temperatre, Kelvins, spectra are shown with the "T" command.
 alt="Calibrated spectra, showing the intensity in Kelvins versus velocity on the x axis." align="center"></a>
 
 Glen Langston --- National Science Foundation, May 29, 2020
+

@@ -1,23 +1,22 @@
-These steps are for GNU Radio 3.8 on Ubuntu 20.04. For a newer computer, use the [current installation guide](https://rail.wvu.edu/dspira/install-software/).
-
 - [Installing gr-radio_astro for GNURadio 3.7](#installing-gr-radio-astro-for-gnuradio-37)
 - [Installing gr-radio_astro for GNUradio 3.8](#installing-gr-radio-astro-for-gnuradio-38)
     + [Aside: Installing GNURadio in Ubuntu 20.04](#aside--installing-gnuradio-in-ubuntu-2004)
   * [Installing the latest tested build](#installing-the-latest-tested-build)
   * [Installing from github](#installing-from-github)
+    + [developing for GNURadio 3.8](#developing-for-gnuradio-38)
 
 
 # Installing gr-radio_astro for GNURadio 3.7
 
-GNURadio 3.7 is not longer support. The `gr37-maint` branch is the last 3.7 codebase. 
+GNURadio 3.7 is not longer support. `gr37-maint` branch is the last 3.7 codebase. 
 
 ***
 
 # Installing gr-radio_astro for GNUradio 3.8
 
-This version of the package works with GNURadio 3.8 and python 3.
+GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3.
 
-_Note: on Ubuntu 20.04 `apt` installs GNURadio 3.8 by default._
+_Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default. Ubuntu 20.04 and up work with this software out of the box_
 
 ***
 
@@ -88,3 +87,22 @@ sudo make install
 7. If the folder `radio_astro` exists, delete it by typing `sudo rm -rf radio_astro`.
 8. Check for proper installment by opening a new terminal window and starting Gnuradio (`gnuradio-companion`)
 9. Run `spectrometer_w_cal.grc`. If no error occurs, installation was a success!
+
+
+### developing for GNURadio 3.8
+
+Restrict all development and testing to the `gr38-dev` branch
+* switch to the `gr38_dev` branch
+```
+git clone http://www.github.com/WVURAIL/gr-radio_astro
+cd gr-radio_astro
+git checkout gr38_dev
+```
+* Submit pull request to merge into the `gr38` release branch 
+
+* A simple way to do this on github.com is by going to [this Link](https://github.com/WVURAIL/gr-radio_astro/compare/gr38...gr38_dev). Compare the changes, of satisfied click the create pull request button.
+
+
+
+
+
