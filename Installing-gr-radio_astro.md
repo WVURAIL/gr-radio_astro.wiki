@@ -91,16 +91,17 @@ sudo make install
 
 ### developing for GNURadio 3.8
 
-Restrict all development and testing to the `gr38-dev` branch
-* switch to the `gr38_dev` branch
+Restrict all development and testing to a branch of your own
+* make your branch from the `gr38` branch
 ```
 git clone http://www.github.com/WVURAIL/gr-radio_astro
 cd gr-radio_astro
-git checkout gr38_dev
+git checkout gr38
+git checkout -b my-changes
 ```
 * Submit pull request to merge into the `gr38` release branch 
 
-* A simple way to do this on github.com is by going to [this Link](https://github.com/WVURAIL/gr-radio_astro/compare/gr38...gr38_dev). Compare the changes, of satisfied click the create pull request button.
+* A simple way to do this on github.com is by going to [this Link](https://github.com/WVURAIL/gr-radio_astro/compare). Choose `gr38` as the base and your branch to compare. Compare the changes, of satisfied click the create pull request button.
 
 
 
