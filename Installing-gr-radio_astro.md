@@ -16,7 +16,7 @@ GNURadio 3.7 is not longer support. `gr37-maint` branch is the last 3.7 codebase
 
 GNURadio 3.8 is the latest GNURadio version, the package has been completely reworked to work with GNURadio 3.8 and python 3.
 
-_Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default. Ubuntu 20.04 and up work with this software out of the box_
+_Note: on Ubuntu 20.04 `apt` installs GNURadio 3.8, and the steps below are for it. Ubuntu 22.04 and later install a newer GNURadio: follow the [README](https://github.com/WVURAIL/gr-radio_astro/blob/main/docs/README.md) instead._
 
 ***
 
@@ -28,7 +28,7 @@ _Note: on Ubuntu 20.04 `apt` has GNUradio 3.8 is installed by default. Ubuntu 20
 
 * Also install the following packages
 
-`sudo apt install git cmake liborc-0.4-dev`
+`sudo apt install git cmake liborc-0.4-dev swig`
 
 ***
 
@@ -64,7 +64,7 @@ and then run the following command to make sure it is installed in the python en
 * Open **Terminal**
 * Clone the repository 
 
-`git clone -b v2020.08-gr38 https://github.com/WVURAIL/gr-radio_astro.git`
+`git clone -b gr38 https://github.com/WVURAIL/gr-radio_astro.git`
 
 * Move into the cloned repository `cd gr-radio_astro`
 * make a build directory `mkdir build` and go inside it `cd build`
@@ -73,6 +73,7 @@ and then run the following command to make sure it is installed in the python en
 cmake ..
 sudo make
 sudo make install
+sudo ldconfig
 ```
 **Additional Steps for setting the proper Python environment:**
 
